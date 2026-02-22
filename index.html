@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Untuk Kamu 💌</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Great+Vibes&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Particles background -->
+  <div class="particles" id="particles"></div>
+
+  <!-- ===== LANDING PAGE ===== -->
+  <section id="landing" class="page active">
+    <div class="landing-content">
+      <div class="crown-icon">👑</div>
+      <h1 class="main-title">Pesan Rahasia<br/><span class="italic-gold">Untukmu</span></h1>
+      <p class="subtitle">Ada sesuatu yang ingin aku sampaikan...</p>
+      <div class="name-input-wrap">
+        <input type="text" id="targetName" placeholder="Tulis namamu di sini..." autocomplete="off"/>
+        <button id="btnReveal" onclick="revealSlides()">
+          <span>Buka Pesan 💌</span>
+        </button>
+      </div>
+      <p class="hint-text">✨ Klik namamu setelah mengisi</p>
+    </div>
+    <div class="rose-deco left">🌹</div>
+    <div class="rose-deco right">🌹</div>
+  </section>
+
+  <!-- ===== SLIDES ===== -->
+  <section id="slides-section" class="page">
+    <div class="name-display" id="nameDisplay"></div>
+
+    <!-- Slide Container -->
+    <div class="slide-wrapper">
+      <!-- Slide 1 -->
+      <div class="slide active" data-slide="0">
+        <div class="slide-inner">
+          <div class="gif-box">
+            <img src="https://i.pinimg.com/originals/90/c5/5f/90c55f5ae837a02d9d4080cc32a04782.gif" alt="romantic gif" class="romantic-gif"/>
+          </div>
+          <h2 class="slide-title">Sejak Pertama Kali</h2>
+          <p class="slide-text">Sejak pertama kali aku melihatmu, dunia ini seolah berhenti berputar. Matamu seperti bintang di malam yang paling indah — tidak bisa kuhindari, tidak bisa kuhilangkan dari pikiranku.</p>
+          <div class="rose-line">— 🌹 —</div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide" data-slide="1">
+        <div class="slide-inner">
+          <div class="gif-box">
+            <img src="https://i.pinimg.com/originals/0e/98/8a/0e988a5f956b1b538e4c78a14553c375.gif" alt="romantic gif" class="romantic-gif"/>
+          </div>
+          <h2 class="slide-title">Kamu Adalah Alasanku</h2>
+          <p class="slide-text">Setiap pagi aku terbangun dengan senyum karena memikirkanmu. Kamu bukan sekadar seseorang yang aku suka — kamu adalah alasan mengapa aku percaya bahwa cinta sejati itu ada.</p>
+          <div class="rose-line">— 💫 —</div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="slide" data-slide="2">
+        <div class="slide-inner">
+          <div class="gif-box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmK2JRx67B8G3sTw3YqcQysQ7Ng2rMZK3Z2g&s" alt="romantic gif" class="romantic-gif"/>
+          </div>
+          <h2 class="slide-title">Di Setiap Detikku</h2>
+          <p class="slide-text">Ketika hujan turun, aku memikirkanmu. Ketika lagu favorit diputar, aku memikirkanmu. Ketika malam datang dan bintang bersinar — satu-satunya yang ada di pikiranku hanyalah kamu.</p>
+          <div class="rose-line">— 🌙 —</div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="slide" data-slide="3">
+        <div class="slide-inner">
+          <div class="gif-box">
+            <img src="https://i.pinimg.com/originals/b7/f4/da/b7f4da97c2ff44b43bf04f6997047100.gif" alt="romantic gif" class="romantic-gif"/>
+          </div>
+          <h2 class="slide-title">Hatiku Berbicara</h2>
+          <p class="slide-text">Aku tidak pandai merangkai kata, tapi hatiku selalu bicara tentangmu. Kamu adalah melodi termanis yang pernah aku dengar, dan aku ingin mendengarnya seumur hidup.</p>
+          <div class="rose-line">— 💖 —</div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="slide" data-slide="4">
+        <div class="slide-inner">
+          <div class="gif-box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl_FCBN7RjS28xQKIFLABFTuIuGTF0VxvIwA&s" alt="romantic gif" class="romantic-gif"/>
+          </div>
+          <h2 class="slide-title">Aku Siap Bercerita</h2>
+          <p class="slide-text">Kamu layak mendapat seseorang yang mencintaimu sepenuh hati. Izinkan aku menjadi orang itu. Izinkan aku hadir di setiap ceritamu — di hari baik maupun hari yang berat.</p>
+          <div class="rose-line">— ✨ —</div>
+        </div>
+      </div>
+
+      <!-- Slide 6 - Final Question -->
+      <div class="slide" data-slide="5">
+        <div class="slide-inner">
+          <div class="gif-box">
+            <img src="https://i.pinimg.com/originals/83/d9/b1/83d9b12b1010d34d5c39cb92b64f4bbf.gif" alt="romantic gif" class="romantic-gif"/>
+          </div>
+          <h2 class="slide-title final-question">💝 Maukah kamu menjadi pacarku? 💝</h2>
+          <p class="slide-text">Jika kamu sampai di sini, berarti aku sudah memberitahumu segalanya. Sekarang giliran kamu untuk menjawab...</p>
+          <div class="question-buttons">
+            <button class="btn-yes" onclick="sayYes()">💕 MAU</button>
+            <button class="btn-no" id="btnNo" onclick="moveNoBtn()">😅 Tidak Mau</button>
+          </div>
+          <p class="reject-counter" id="rejectCounter"></p>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <button class="nav-btn prev" id="prevBtn" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="nav-btn next" id="nextBtn" onclick="changeSlide(1)">&#10095;</button>
+
+      <!-- Dots -->
+      <div class="dots">
+        <span class="dot active" onclick="goToSlide(0)"></span>
+        <span class="dot" onclick="goToSlide(1)"></span>
+        <span class="dot" onclick="goToSlide(2)"></span>
+        <span class="dot" onclick="goToSlide(3)"></span>
+        <span class="dot" onclick="goToSlide(4)"></span>
+        <span class="dot" onclick="goToSlide(5)"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SUCCESS PAGE ===== -->
+  <section id="success-page" class="page">
+    <div class="success-content">
+      <div class="big-heart">💖</div>
+      <h2 class="success-title">Yeayyy! 🎉</h2>
+      <p class="success-text">Kamu membuat hariku jadi yang terindah! Aku akan selalu menjagamu dengan sepenuh hati 🌹</p>
+      <div class="gif-box center-gif">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaBWCH5nUS65HwQymLfdckkUCSPv3Nk6e7ng&s" alt="celebrate" class="romantic-gif"/>
+      </div>
+      <a class="wa-btn" id="waBtn" href="#" target="_blank">
+        💬 Kirim Balasan ke WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- Audio -->
+  <audio id="bgMusic" loop>
+    <source src="audio/1.mp3" type="audio/mpeg"/>
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
